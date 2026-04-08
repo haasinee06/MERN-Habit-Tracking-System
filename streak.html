@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HabitNova</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Header -->
+    <div class="top-bar">
+        <h2>HabitNova</h2>
+        <button onclick="toggleTheme()" class="theme-btn">🌙</button>
+    </div>
+
+    <!-- Progress Summary -->
+    <div class="summary-card">
+        <h3 id="progressText">0% Completed</h3>
+        <canvas id="progressChart"></canvas>
+    </div>
+
+    <!-- Add Habit -->
+    <div class="add-habit">
+        <input type="text" id="habitInput" placeholder="Create new habit...">
+        <button onclick="addHabit()">Add</button>
+    </div>
+
+    <!-- Habit List -->
+    <ul id="habitList" class="habit-list"></ul>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+        <span>🏠</span>
+        <span>📊</span>
+        <span>⚙️</span>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

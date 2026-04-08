@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>HabitNova - Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="top-bar">
+<h2>Welcome 👋</h2>
+<button onclick="logout()" class="logout-btn">Logout</button>
+</div>
+
+<div class="summary-card">
+<h3 id="progressText">0% Completed</h3>
+</div>
+
+<div class="add-habit">
+<input type="text" id="habitInput" placeholder="Create new habit...">
+<button onclick="addHabit()">Add</button>
+</div>
+
+<ul id="habitList" class="habit-list"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
